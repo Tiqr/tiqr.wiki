@@ -38,7 +38,7 @@ Tiqr has a server side that takes care of the login and enrollment for the app. 
 
 ### Input parameters
 
-    key    Token that was generated at the start of the enrollment process
+    key    Token that was generated at the start of the enrollment process and was retrieved using the QR code
 
 ### Output
 
@@ -54,7 +54,7 @@ Tiqr has a server side that takes care of the login and enrollment for the app. 
         },
         "identity": {
             "identifier": 1, // user id
-            "displayName": "Tiqr" // user display name
+            "displayName": "John Doe" // user display name
         }
     }    
 
@@ -62,7 +62,7 @@ Tiqr has a server side that takes care of the login and enrollment for the app. 
 
 ### Input parameters
 
-    key       Token that was generated at the start of the enrollment process
+    key       Token that was generated at the start of the enrollment process and was retrieved using the QR code
     secret    The generated secret
 
 ### Output
