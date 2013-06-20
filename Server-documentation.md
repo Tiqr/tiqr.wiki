@@ -63,7 +63,7 @@ Tiqr has a server side that takes care of the login and enrollment for the app. 
 ### Input parameters
 
     key       Token that was generated at the start of the enrollment process
-    secret    The users password
+    secret    The generated secret
 
 ### Output
 
