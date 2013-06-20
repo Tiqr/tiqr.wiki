@@ -1,6 +1,6 @@
 When using the phone to login or enroll you can choose to have JSON responses instead of plain text. The json response will look like this:
 
-## For login:
+## Login:
 
     {
         "responseCode": 1,
@@ -8,7 +8,7 @@ When using the phone to login or enroll you can choose to have JSON responses in
         "duration": 5 // in minutes, optional, only present when responseCode is 204 (account blocked) and temporary blocks are enabled in the config
     }
 
-### This is a list of all responseCodes for login and their meaning:
+### List of all responseCodes for login and their meaning
 
 ***
 1    Login ok
@@ -25,13 +25,13 @@ When using the phone to login or enroll you can choose to have JSON responses in
 ***  
 
 
-##For enrollment:
+##Enrollment:
 
     {
         "responseCode": 1
     }
 
-### This is a list of all responseCodes for enrollment and their meaning:
+### List of all responseCodes for enrollment and their meaning
 
 ***
 1    Enrollment ok
