@@ -78,7 +78,7 @@ The enrollmentUrl should already contain any variable that the server needs to i
 
 ## Enroll endpoint
 
-After scanning the enrollment QR, the client should generate a shared secret for this identity and pass it on to the enrollment endpoint. The endpoint to use is defined in the metadata retrieved in the previous step. 
+After retrieving the enrollment metadata, the client should generate a shared secret for this identity and pass it on to the enrollment endpoint. The endpoint to use is defined in the metadata retrieved in the previous step. 
 
 ### POST parameters
 
