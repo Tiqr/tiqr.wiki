@@ -84,7 +84,10 @@ After retrieving the enrollment metadata, the client should generate a shared se
 
 The client should perform a POST request to the URL specified by enrollmentUrl in the metadata. It should post the generated secret as part of the request, so that the server and client now have a shared secret.
 
-* secret    The generated secret
+POST parameters:
+* secret:    The generated secret
+
+The parameters should be passed as a regular HTTP POST request.
 
 ### Enrollment response
 
