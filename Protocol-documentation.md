@@ -29,6 +29,7 @@ Servers should generate a QR code that the client will use to perform the enroll
 
 `
 urlhandler://metadataurl
+`
 
 An example:
 
