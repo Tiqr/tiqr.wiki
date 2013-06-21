@@ -102,6 +102,8 @@ A list of all responseCodes for enrollment and their meaning:
 * 1    Enrollment ok
 * 101  Enrollment error
 
+# Authentication protocol
+
 ## Login
 
 ### Input parameters:
