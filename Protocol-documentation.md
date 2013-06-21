@@ -55,23 +55,22 @@ This methodology makes the Tiqr protocol very versatile; by having the server sp
 
 The server will return a response that looks like the following:
 
-`
-{
-    "service": {
-        "displayName": "Tiqr Demo", // display name of the service
-        "identifier": "tiqr", // unique identifier. Using a 'com.example.tiqrserver' scheme is recommended
-        "logoUrl": "http://example.com/logo.png", // A url of a logo that a client may display to visualize this server.
-        "infoUrl": "http://example.com/about", // An info url with more information about this server
-        "authenticationUrl": "http://example.com/login", // The endpoint for authentication
-        "ocraSuite": "OCRA-1:HOTP-SHA1-6:QH10-S", // the OCRA suite the server will use for challenge/response
-        "enrollmentUrl": "http://example.com/enroll?key=1413ab134eff" // The endpoint for the enrollment process
-    },
-    "identity": {
-        "identifier": 1, // user identifier
-        "displayName": "John Doe" // user display name
-    }
-}    
-`
+
+    {
+        "service": {
+            "displayName": "Tiqr Demo", // display name of the service
+            "identifier": "tiqr", // unique identifier. Using a 'com.example.tiqrserver' scheme is recommended
+            "logoUrl": "http://example.com/logo.png", // A url of a logo that a client may display to visualize this server.
+            "infoUrl": "http://example.com/about", // An info url with more information about this server
+            "authenticationUrl": "http://example.com/login", // The endpoint for authentication
+            "ocraSuite": "OCRA-1:HOTP-SHA1-6:QH10-S", // the OCRA suite the server will use for challenge/response
+            "enrollmentUrl": "http://example.com/enroll?key=1413ab134eff" // The endpoint for the enrollment process
+        },
+        "identity": {
+            "identifier": 1, // user identifier
+            "displayName": "John Doe" // user display name
+        }
+    }    
 
 As you can see, the response contains 2 pieces of information: info about the server itself, and info about the identity to be enrolled. The server metadata should be stored by the client for later use, alongside the identity. The identity specifies the user to be enrolled.
 
