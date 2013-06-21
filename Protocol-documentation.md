@@ -93,11 +93,9 @@ The parameters should be passed as a regular HTTP POST request.
 
 The enrollment server endpoint should respond to the client request with the following JSON body:
 
-`
-{
-     "responseCode": 1
-}
-`
+    {
+        "responseCode": 1
+    }
 
 A list of all responseCodes for enrollment and their meaning:
 
