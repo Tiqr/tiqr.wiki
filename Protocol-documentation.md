@@ -1,6 +1,43 @@
-Tiqr has a server side that takes care of the login and enrollment for the app. Depending on the version that you use it will return the response in either plain text or JSON. The version is determined by this header:
+# Introduction
+This document describes the Tiqr protocol between Tiqr clients and servers. Each step in the process is documented from the view of the server and from the client. If you're implementing a Tiqr server, you will want to adhere to the server side of the protocol. If you're developing a client, you will want to know what to send to the server.
 
-    X-TIQR-Protocol-Version: 2 // if this value is 1 or if the header is omitted plain text responses will be send
+# General information
+
+## Versioning
+
+There have been 2 major versions of the Tiqr protocol. The first, from the initial prototype, was a simple, ASCII based protocol that exchanged simple responses such as 'OK'. As the Tiqr system got more features, we needed the ability to add more data to various responses, so we eventually switched to JSON based messages. 
+
+This was done in a backward compatible way: servers include a version indicator in their QR code and version headers in their responses, so that clients know what the max version is the server supports. Clients include a version header in their request, to indicate the maximum version a client understands.
+
+The protocol to be used is the minimum of the two; e.g. if both client and server advertise version 2, then version 2 will be used for response formatting. If one of the 2 advertises version 1, then version 1 (ascii) will be used.
+
+Example of the version header:
+
+``X-TIQR-Protocol-Version: 2``
+
+When implementing a server or a client, always include this header in any request or response.
+
+# Enrollment protocol
+
+### Input parameters
+
+    key       Token that was generated at the start of the enrollment process and was retrieved using the QR code
+    secret    The generated secret
+
+### Output
+
+    {
+        "responseCode": 1
+    }
+
+### List of all responseCodes for enrollment and their meaning
+
+***
+1    Enrollment ok
+***
+101  Enrollment error
+***
+
 
 ## Login
 
@@ -57,24 +94,3 @@ Tiqr has a server side that takes care of the login and enrollment for the app. 
             "displayName": "John Doe" // user display name
         }
     }    
-
-## Enrollment
-
-### Input parameters
-
-    key       Token that was generated at the start of the enrollment process and was retrieved using the QR code
-    secret    The generated secret
-
-### Output
-
-    {
-        "responseCode": 1
-    }
-
-### List of all responseCodes for enrollment and their meaning
-
-***
-1    Enrollment ok
-***
-101  Enrollment error
-***
