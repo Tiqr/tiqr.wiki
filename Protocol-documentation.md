@@ -127,7 +127,7 @@ A list of all responseCodes for enrollment and their meaning:
 ***
 200  Login error, unknown
 ***
-201  Invalid response, user may not be known or username/password combination is invalid
+201  Invalid response, username/password combination is invalid
 ***
 202  Invalid request
 ***
@@ -135,3 +135,5 @@ A list of all responseCodes for enrollment and their meaning:
 ***
 204  Account blocked, this could be temporary and therefore duration could be part of the response as well
 ***  
+205 Invalid user
+***
