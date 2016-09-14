@@ -38,8 +38,9 @@ tiqrenroll://https://tiqrserver.com/metadata?key=a9b13aaf34ff
 `
 
 The url consist of the following main parts:
-* urlhandler: The url handler can be used to distinguish between tiqr clients. Typically a tiqr client supports any tiqr server, but if a user uses a generic QR code scanner to scan the QR, then this urlhandler can tell the user's phone which app to start up to process the QR code. 'tiqrenroll' will trigger the Tiqr app on Android and iOS. 
-* metadataurl: This is the URL of the endpoint that the server implements to provide the enrollment details. This url typically contains a key or session identifier or token so that the server knows which enrollment session this is about.  
+
+* **urlhandler:** The url handler can be used to distinguish between tiqr clients. Typically a tiqr client supports any tiqr server, but if a user uses a generic QR code scanner to scan the QR, then this urlhandler can tell the user's phone which app to start up to process the QR code. 'tiqrenroll' will trigger the Tiqr app on Android and iOS. 
+* **metadataurl:** This is the URL of the endpoint that the server implements to provide the enrollment details. This url typically contains a key or session identifier or token so that the server knows which enrollment session this is about.  
 
 ## Enrollment metadata
 
@@ -99,7 +100,7 @@ The enrollment server endpoint should respond to the client request with the fol
 
 A list of all responseCodes for enrollment and their meaning:
 
-* 1    Enrollment ok
+* 1    Enrollment OK
 * 101  Enrollment error
 
 # Authentication protocol
@@ -122,18 +123,12 @@ A list of all responseCodes for enrollment and their meaning:
 
 ### List of all responseCodes for login and their meaning
 
-***
-1    Login ok
-***
-200  Login error, unknown
-***
-201  Invalid response, username/password combination is invalid
-***
-202  Invalid request
-***
-203  Invalid challenge
-***
-204  Account blocked, this could be temporary and therefore duration could be part of the response as well
-***  
-205 Invalid user
-***
+|responseCode|Description|
+|-----|----|
+| 1   | Login OK |
+| 200 | Login error, unknown |
+| 201 | Invalid response, username/password combination is invalid |
+| 202 | Invalid request |
+| 203 | Invalid challenge |
+| 204 | Account blocked, this could be temporary and therefore duration could be part of the response as well |
+| 205 | Invalid user |
