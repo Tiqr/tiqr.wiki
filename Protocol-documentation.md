@@ -102,7 +102,7 @@ A list of all responseCodes for enrollment and their meaning:
 
 |responseCode|Description|
 |-----|----|
-| 1   | Login OK |
+| 1   | Enrollment OK |
 | 101 | Enrollment error |
 
 # Authentication protocol
