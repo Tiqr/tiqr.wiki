@@ -100,7 +100,7 @@ The enrollment server endpoint should respond to the client request with the fol
 
 A list of all responseCodes for enrollment and their meaning:
 
-|ResponseCode|Description|
+|responseCode|Description|
 |-----|----|
 | 1   | Login OK |
 | 101 | Enrollment error |
@@ -125,7 +125,7 @@ A list of all responseCodes for enrollment and their meaning:
 
 ### List of all responseCodes for login and their meaning
 
-|ResponseCode|Description|
+|responseCode|Description|
 |-----|----|
 | 1   | Login OK |
 | 200 | Login error, unknown |
