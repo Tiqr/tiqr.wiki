@@ -59,5 +59,6 @@ Note that we specify `0` as our IP address. This is important because the web se
 	$ ifconfig en0 | grep inet
 		inet 192.0.2.1 netmask 0xffffff00 broadcast 192.0.2.255
 
-
 So if your IP address is 192.0.2.1, point your browser to http://192.0.2.1:8080
+
+Then, use the tiqr app on your Android phone to enrol a new account. Note that using an iOS device requires the use of https for enrolment due to Apple's [App Transport Security](https://developer.apple.com/news/?id=12212016b).
