@@ -1,6 +1,6 @@
 # Quick start
 
-This document describes how to get a tiqr demo running on your system using the [SimpleSAMLphp tiqr](https://github.com/SURFnet/simplesamlphp-module-authtiqr) module.
+This document describes how to get a tiqr demo running on your system using the [SimpleSAMLphp tiqr module](https://github.com/SURFnet/simplesamlphp-module-authtiqr).
 It is written for linux and osx. Other systems will probably need some modifications. 
 
 	$ sudo apt install php php-sqlite3 php-dom php-curl php-gmp php-gd
