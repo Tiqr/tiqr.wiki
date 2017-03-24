@@ -48,10 +48,10 @@ Start your web server using
 
 	$ php -S 0:8080 -t www
 
-Note that we specify `0` as our IP address. This is important because the web server needs to listen on all interfaces so that your mobile phone's tiqr app can communicate with your web server. For this to work, make sure that your phone can communicate with your web server. Use a tool like `ifconfig` to find out what IP address to use, for instance:
+Note that we specify `0` as our IP address. This is important because the web server needs to listen on all interfaces so that your mobile phone's tiqr app can communicate with your web server. For this to work, also make sure nothing is blocking communication between your phone and your web server. Use a tool like `ifconfig` to find out what IP address to use, for instance:
 
 	$ ifconfig en0 | grep inet
 		inet 192.0.2.1 netmask 0xffffff00 broadcast 192.0.2.255
 
 
-Then, point your browser to http://192.0.2.1:8080
+So if your IP address is 192.0.2.1, point your browser to http://192.0.2.1:8080
