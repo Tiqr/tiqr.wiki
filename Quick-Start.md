@@ -5,7 +5,7 @@ It is written for linux and osx. Other systems will probably need some modificat
 
 It is assumed you have a working php setup. Note that tiqr requires some php packages for interfacing to `curl` and `gd`, for example. On an Ubuntu 16.04 (Xenial Xerus) system, php can be installed with:
 
-	$ sudo apt install php php-sqlite3 php-dom php-curl php-gmp php-gd
+	$ sudo apt install php php-zip php-sqlite3 php-dom php-curl php-gmp php-gd
 
 Mac osx users can use [HomeBrew](https://brew.sh) to install for a particular version of php (php 5.6 for instance):
 
