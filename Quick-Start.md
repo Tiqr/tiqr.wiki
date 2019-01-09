@@ -13,7 +13,7 @@ Mac osx users can use [HomeBrew](https://brew.sh) to install for a particular ve
 
 # Step 1: install SimpleSAMLphp
 
-(Download)[https://github.com/simplesamlphp/simplesamlphp/releases] and unpack the latest SimpleSAMLphp release from github. For example:
+[Download](https://github.com/simplesamlphp/simplesamlphp/releases) and unpack the latest SimpleSAMLphp release from github. For example:
 
 	$ wget https://github.com/simplesamlphp/simplesamlphp/releases/download/v1.14.11/simplesamlphp-1.14.11.tar.gz
 	$ tar xzf simplesamlphp-1.14.11.tar.gz
